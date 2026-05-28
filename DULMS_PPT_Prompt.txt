@@ -1,0 +1,133 @@
+Create a professional presentation EXACTLY matching the following design style:
+
+🎨 DESIGN STYLE:
+- Dark futuristic theme (deep navy blue gradient background)
+- Accent color: neon blue / cyan (#00BFFF / #00D1FF)
+- Text color: white + light gray
+- Modern AI / tech vibe
+- Clean, minimal, high-end UI style
+- Rounded cards with soft glow
+- Subtle animations (fade + slide)
+- Arabic language (primary) with some English words
+
+🧱 SLIDE STRUCTURE (VERY IMPORTANT – FOLLOW EXACTLY):
+
+1) TITLE SLIDE:
+- Title: "DULMS Master Bot"
+  - "DULMS" in white
+  - "Master Bot" in bright blue
+- Subtitle in Arabic:
+  "مساعدك الجامعي الذكي الذي لا ينام 🤖"
+- Footer:
+  Developed by: [Your Name]
+  Delta University | AI Engineering
+- Centered layout
+
+----------------------------------------
+
+2) PROBLEM SLIDE:
+- Big Arabic text (centered)
+- Highlight key words in blue
+- Add emoji (🙋‍♂️)
+- Style like a quote
+
+Text idea:
+مين فينا في يوم من الأيام فاته كويز أو ديدلاين؟
+عشان بس نسي يفتح المنصة؟
+
+----------------------------------------
+
+3) OVERVIEW SLIDE:
+- Left: image of futuristic robot (AI theme)
+- Right: bullet points with icons
+
+Points:
+- مساعدك التقني 24/7
+- يفحص الإعلانات والواجبات والغياب
+- يرسل تقارير على Telegram
+- مجاني بالكامل
+
+----------------------------------------
+
+4) FEATURES SLIDE:
+- Title: قدرات البوت الأساسية
+- 3 cards horizontally
+- Each card:
+  icon + title + short description
+
+Cards:
+- متابعة الغياب
+- صائد الديدلاينز
+- الراداري
+
+----------------------------------------
+
+5) TECHNOLOGIES SLIDE:
+- Table design (modern)
+- Two columns:
+  Tool / Role
+
+Include:
+Python
+Selenium
+GitHub Actions
+Telegram API
+
+----------------------------------------
+
+6) HOW IT WORKS SLIDE:
+- Horizontal timeline (4 steps)
+- Steps:
+1 → Python code runs
+2 → Selenium scrapes data
+3 → GitHub Actions automation
+4 → Telegram sends alert
+
+- Add futuristic image at bottom
+
+----------------------------------------
+
+7) SECURITY SLIDE:
+- Left: text
+- Right: cybersecurity image (lock)
+
+Points:
+- مفتوح المصدر
+- GitHub Secrets
+- حسابك فقط
+- آمن 100%
+
+----------------------------------------
+
+8) STEPS TO USE:
+- 3 cards:
+Step 1: Fork repo
+Step 2: Add secrets
+Step 3: Enable Actions
+
+----------------------------------------
+
+9) CTA SLIDE:
+- Title: ابدأ الآن
+- Add QR code
+- Add GitHub link
+- Add mobile image
+
+----------------------------------------
+
+10) IMAGE SOURCES:
+- Small text list of sources
+- Clean footer layout
+
+----------------------------------------
+
+⚡ EXTRA REQUIREMENTS:
+- Use smooth transitions
+- Use icons for each section
+- Maintain spacing and alignment perfectly
+- Keep consistent typography across all slides
+- Make it look like a premium tech startup presentation
+
+IMPORTANT:
+The output MUST look visually identical to a modern AI product pitch deck.
+Focus heavily on UI design, not just text.
